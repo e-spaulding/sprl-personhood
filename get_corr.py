@@ -8,7 +8,7 @@ data_from = 'coha'
 use_pre_registered = False
 N = 5
 
-entities = pd.read_csv(f'data/grouped_and_labeled_data/{data_from}_mean_entity_scores.csv')
+entities = pd.read_csv(f'data/grouped-and-labeled-data/{data_from}_mean_entity_scores.csv')
 
 if use_pre_registered:
     pre_registered_entities = ['human','man', 'woman', 'boy',
@@ -40,7 +40,7 @@ for prop1, prop2 in pairs_to_subtract:
     top_entities = pd.concat([top_entities, diff_scores], ignore_index=True)
 
 # save to csv (if desired)
-# top_entities.to_csv('data/grouped_and_labeled_data/coha_top_entities_with_diff.csv', index=False)
+# top_entities.to_csv('data/grouped-and-labeled-data/coha_top_entities_with_diff.csv', index=False)
 
 # make dowty_instrument_binary property
 instrument_binary_scores = top_entities[top_entities['property'] == 'dowty_instrument'][['entity', 'binary_mean_score']].copy()
@@ -59,7 +59,7 @@ print(top_entities.head())
 
 if data_from == 'coha' or data_from == 'gold':
     # Survey results from Ash et. al. for verification of the SPRL Measures
-    items_agg = pd.read_csv('/Users/elizabeth/Code/sprl-applications/data/agency-patiency-survey/items-agg.csv')
+    items_agg = pd.read_csv('data/agency-patiency-survey/items-agg.csv')
     # only take entities from top_entities
     items_agg = items_agg[items_agg['item'].isin(top_entities['entity'])]
     # sort the same as top_entities (first add n for sorting)
@@ -76,7 +76,7 @@ if data_from == 'coha' or data_from == 'gold':
         combined_results[f'{k}-rank'] = combined_results[k].rank()
 
 elif data_from == 'acl':
-    avg_results = pd.read_csv('anthro_entity_avg_results_V5.csv')
+    avg_results = pd.read_csv('data/anthroscore/acl_anthroscore_averages.csv')
     # now sort according to entities df
     avg_results = avg_results[avg_results['original_term'].isin(top_entities['entity'])].copy()
 
@@ -94,7 +94,7 @@ elif data_from == 'acl':
     combined_results = avg_results.merge(top_entities, left_on='original_term', right_on='entity')
 
 # save to csv (if desired)
-combined_results.to_csv(f'data/grouped_and_labeled_data/{data_from}_combined_results.csv', index=False)
+combined_results.to_csv(f'data/grouped-and-labeled-data/{data_from}_combined_results.csv', index=False)
 
 corr_stats = []
 
@@ -133,7 +133,6 @@ for key in keys_to_score_against:
         corr_stats.append({'|E|': size_e, 'metric1': key, 'metric2': l, 'pearson_r': pearson_r, 'pearson_p': pearson_p, 'spearman_r': spearman_r, 'spearman_p': spearman_p})
         
     if key == 'diff':
-        # also get correlation with lax_proto_agent-lax_experiencer
         pearson_r, pearson_p = pearsonr(items_agg[key], top_entities['dowty_proto_agent-dowty_experiencer'])
         spearman_r, spearman_p = spearmanr(items_agg[key], top_entities['dowty_proto_agent-dowty_experiencer'])
         something_was_printed = False

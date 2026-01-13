@@ -1,0 +1,3 @@
+# Instructions
+
+It takes a long time to re-run AnthroScore on all the abstracts and all of the entities, but you can do so by getting the [AnthroScore source code](https://github.com/myracheng/AnthroScore) and running it on `data/grouped-and-labeled-data/acl_for_anthroscore.csv` (`get_means.py` creates that file), with the entity list `data/entity-lists/acl_entities.txt`. Or, refer to the averaged AnthroScore values for each entity in this directory.
