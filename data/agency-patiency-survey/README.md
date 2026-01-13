@@ -1,0 +1,2 @@
+# Instructions
+Here is where the survey data (human judgements on 255 entities) from [Evidence on historical mind perceptions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3959847) should be kept. Download the survey data `items-agg.csv` from [this Github repo](https://github.com/dominiksinsaarland/Evidence_Historical_Mind_Perceptions_Natural_Language) and move it to this repository.

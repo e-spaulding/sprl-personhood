@@ -1,0 +1,3306 @@
+{
+  "mag_1865_528750.txt-12": {
+    "sentence": "byron said he hated to see a woman eat ; and there is a class of housekeepers who certainly return the compliment upon men.",
+    "predicates": [
+      {
+        "text": "eat",
+        "position": 8,
+        "arguments": [
+          {
+            "position": 7,
+            "text": "woman",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.612062931060791,
+                "binary_prediction": true
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.771980881690979,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.9323524236679077,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.9230169653892517,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.4776678681373596,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9762753844261169,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9850128889083862,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9541486501693726,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.0175480879843235,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.305512011051178,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6511979103088379,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.5541709065437317,
+                "binary_prediction": true
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.13521981239318848,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.24178621172904968,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "woman"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-52": {
+    "sentence": "but some persons find cheese good for dyspepsia, many advocate icecream, others can eat only beans, while some are cured by popped corn.",
+    "predicates": [
+      {
+        "text": "find",
+        "position": 3,
+        "arguments": [
+          {
+            "position": 4,
+            "text": "cheese",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.08656685054302216,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.008544043637812138,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.009869132190942764,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.022031957283616066,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.11665418744087219,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.5859526991844177,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9117593169212341,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.6986062526702881,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.07494804263114929,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.16247007250785828,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6062032580375671,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.06963198632001877,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.10091579705476761,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.08405712991952896,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "cheese"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-54": {
+    "sentence": "they would hardly answer a normal appetite ; and any stomach that can steadily withstand the searchingness of soda and tartaric acid / / seems ready to go out to pasture and eat the fences.",
+    "predicates": [
+      {
+        "text": "withstand",
+        "position": 14,
+        "arguments": [
+          {
+            "position": 10,
+            "text": "stomach",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.1804061383008957,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.02361980825662613,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.06797123700380325,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.09133648127317429,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.13020645081996918,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.7046387195587158,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9242276549339294,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.7865085601806641,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.04202970862388611,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.2832075357437134,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6190020442008972,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.10913071036338806,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.14438915252685547,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.19912679493427277,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "stomach"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-78": {
+    "sentence": "who ever tasted anything, save a nut, half so sweet, or who ever anything so pure?",
+    "predicates": [
+      {
+        "text": "save",
+        "position": 5,
+        "arguments": [
+          {
+            "position": 7,
+            "text": "nut",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.12785153090953827,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.026109013706445694,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.09169584512710571,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.0851997435092926,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.30453574657440186,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.8554415702819824,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9208014607429504,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.8387374877929688,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.09789295494556427,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.26306962966918945,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.7212846875190735,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.12076026946306229,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.09679490327835083,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.18458470702171326,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "nut"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-94": {
+    "sentence": "either they didn't scald the meal or they didn't heat the oven, - what in one hand was light beaten gold in another became lead.",
+    "predicates": [
+      {
+        "text": "heat",
+        "position": 11,
+        "arguments": [
+          {
+            "position": 13,
+            "text": "oven",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.12506088614463806,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.017567720264196396,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.03386707603931427,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.05118820443749428,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.28587251901626587,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.8068063259124756,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9335331916809082,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.8677348494529724,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.15276312828063965,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.3881494402885437,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6835554838180542,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.1923089325428009,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.13362422585487366,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.2281547635793686,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "oven"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-99": {
+    "sentence": "you have a deft hand, and will succeed.",
+    "predicates": [
+      {
+        "text": "have",
+        "position": 1,
+        "arguments": [
+          {
+            "position": 4,
+            "text": "hand",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.13520537316799164,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.00868998933583498,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.015128043480217457,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.03013390488922596,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.03439052775502205,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.35767775774002075,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9020841121673584,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.5355246067047119,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.033175285905599594,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.10262768715620041,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.5857475399971008,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.055385880172252655,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.04996226727962494,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.061723507940769196,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "hand"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-123": {
+    "sentence": "perhaps we who never drink coffee can hardly understand the affection its votaries have for it.",
+    "predicates": [
+      {
+        "text": "drink",
+        "position": 4,
+        "arguments": [
+          {
+            "position": 5,
+            "text": "coffee",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.08846957981586456,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.007679118309170008,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.013490297831594944,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.019388485699892044,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.11356768757104874,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.5817713737487793,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.868463397026062,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.6564622521400452,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.13468223810195923,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.2474731206893921,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6157258152961731,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.09675227850675583,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.08051402121782303,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.103314109146595,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "coffee"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-128": {
+    "sentence": "\" while a strong man ejaculated, \" my god, we re short of everything!",
+    "predicates": [
+      {
+        "text": "e ##ja ##cula ##ted",
+        "position": 5,
+        "arguments": [
+          {
+            "position": 4,
+            "text": "man",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.6509280204772949,
+                "binary_prediction": true
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.7973338961601257,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.9056243300437927,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.9322779178619385,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.1772577315568924,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9701658487319946,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9840441346168518,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9672403931617737,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.02681359276175499,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.16809706389904022,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.5681909322738647,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.45925527811050415,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.14190110564231873,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.16057434678077698,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "man"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-129": {
+    "sentence": "i haven't tasted tea or coffee for four months!",
+    "predicates": [
+      {
+        "text": "tasted",
+        "position": 3,
+        "arguments": [
+          {
+            "position": 4,
+            "text": "tea",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.12322249263525009,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.009565519168972969,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.020530013367533684,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.0213332362473011,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.2035042941570282,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.7114221453666687,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9070605039596558,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.7380298972129822,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.15723289549350739,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.2740247845649719,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6223627924919128,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.11028699576854706,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.09077686816453934,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.1294097602367401,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "tea"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-133": {
+    "sentence": "\" no, we could not, with ward beecher, \" bless the man who discovered the immortal berry.",
+    "predicates": [
+      {
+        "text": "bless",
+        "position": 12,
+        "arguments": [
+          {
+            "position": 14,
+            "text": "man",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.3761173188686371,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.5531370043754578,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.8087937831878662,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.8769775629043579,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.588003396987915,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9617705345153809,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9533958435058594,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9316911697387695,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.16013002395629883,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.413455069065094,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.5735074281692505,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.6736829876899719,
+                "binary_prediction": true
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.20944605767726898,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.4243616461753845,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "man"
+          }
+        ]
+      },
+      {
+        "text": "discovered",
+        "position": 16,
+        "arguments": [
+          {
+            "position": 14,
+            "text": "man",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.7293767929077148,
+                "binary_prediction": true
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.7916408777236938,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.907288134098053,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.887945830821991,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.2299661636352539,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9742522239685059,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9841558933258057,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9605535268783569,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.020285574719309807,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.22476063668727875,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.5344961285591125,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.5486113429069519,
+                "binary_prediction": true
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.14741413295269012,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.1824950873851776,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "man"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-147": {
+    "sentence": "none but the woman of resources can do it ; and she knows her realm is as full of strategies as was ever the department of the potomac.",
+    "predicates": [
+      {
+        "text": "knows",
+        "position": 12,
+        "arguments": [
+          {
+            "position": 3,
+            "text": "woman",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.766927182674408,
+                "binary_prediction": true
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.795989453792572,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.9403976798057556,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.9315869808197021,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.11251720041036606,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9773985147476196,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9850828647613525,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9613480567932129,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.00814798567444086,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.10526607185602188,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.502777636051178,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.41660234332084656,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.14402782917022705,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.04290435090661049,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "woman"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-154": {
+    "sentence": "but an american woman can outdo the duchess of sutherland.",
+    "predicates": [
+      {
+        "text": "can",
+        "position": 4,
+        "arguments": [
+          {
+            "position": 3,
+            "text": "woman",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.8072963356971741,
+                "binary_prediction": true
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.8504351377487183,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.9608827233314514,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.9360883831977844,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.19730128347873688,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9735581278800964,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.978783130645752,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9694349765777588,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.017810169607400894,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.19614042341709137,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6574859619140625,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.5871168375015259,
+                "binary_prediction": true
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.17863833904266357,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.16357678174972534,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "woman"
+          }
+        ]
+      },
+      {
+        "text": "out ##do",
+        "position": 5,
+        "arguments": [
+          {
+            "position": 3,
+            "text": "woman",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.7997336983680725,
+                "binary_prediction": true
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.8502075672149658,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.97258061170578,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.9613872766494751,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.29379117488861084,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9896225929260254,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9880437254905701,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9823728203773499,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.019898541271686554,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.2939179241657257,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6875264644622803,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.6735946536064148,
+                "binary_prediction": true
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.21426603198051453,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.21556423604488373,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "woman"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-222": {
+    "sentence": "we agreed that a rump steak was of more uniform richness than a sirloin, the best of the latter being only that luscious strip underlying the bone.",
+    "predicates": [
+      {
+        "text": "underlying",
+        "position": 25,
+        "arguments": [
+          {
+            "position": 27,
+            "text": "bone",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.13526609539985657,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.013888475485146046,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.020431721583008766,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.02316744066774845,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.10724400728940964,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.6365354657173157,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.898415207862854,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.7953695058822632,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.06418679654598236,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.23372434079647064,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.5815265774726868,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.07495880126953125,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.09531951695680618,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.16584770381450653,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "bone"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-223": {
+    "sentence": "\" but, \" added the kindly man, \" i always buy the sirloin, because i give that juicy scrap to my wife.",
+    "predicates": [
+      {
+        "text": "added",
+        "position": 4,
+        "arguments": [
+          {
+            "position": 7,
+            "text": "man",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.8033542037010193,
+                "binary_prediction": true
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.8749730587005615,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.9563120603561401,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.9452998638153076,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.1244177371263504,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9801574349403381,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9877792000770569,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9814828038215637,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.020478414371609688,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.12848716974258423,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6432719230651855,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.3956456482410431,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.11892659217119217,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.09796559065580368,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "man"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-252": {
+    "sentence": "michelet mentions a fish that has the power of multiplying stomachs to the number of one hundred and twenty.",
+    "predicates": [
+      {
+        "text": "mentions",
+        "position": 1,
+        "arguments": [
+          {
+            "position": 3,
+            "text": "fish",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.32987481355667114,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.057381123304367065,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.16211634874343872,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.19603611528873444,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.17391690611839294,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.8231074810028076,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9509925246238708,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.8987874388694763,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.05118256062269211,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.2001848816871643,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.7698822617530823,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.2206374555826187,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.13630695641040802,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.08625787496566772,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "fish"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-255": {
+    "sentence": "do not imagine this a plea for the transcendental diet that drove sydney smith to that pathetic sigh, \" ah, i wish they would allow me even the wing of a roasted butterfly!",
+    "predicates": [
+      {
+        "text": "do",
+        "position": 0,
+        "arguments": [
+          {
+            "position": 30,
+            "text": "wing",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.09803716093301773,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.007961038500070572,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.013506527058780193,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.017122529447078705,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.08093484491109848,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.3405671715736389,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.8229237198829651,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.4172559976577759,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.08014127612113953,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.12866322696208954,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.5361921191215515,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.0388965979218483,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.12158984690904617,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.11782650649547577,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "wing"
+          }
+        ]
+      },
+      {
+        "text": "drove",
+        "position": 11,
+        "arguments": [
+          {
+            "position": 30,
+            "text": "wing",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.07744511216878891,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.007014089729636908,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.01335541158914566,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.013405391946434975,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.0916440486907959,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.45491790771484375,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.8585638999938965,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.5675462484359741,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.0717926025390625,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.1788301318883896,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.49211880564689636,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.05790726840496063,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.0889834314584732,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.1382637768983841,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "wing"
+          }
+        ]
+      },
+      {
+        "text": "allow",
+        "position": 26,
+        "arguments": [
+          {
+            "position": 30,
+            "text": "wing",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.10896942019462585,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.009956243447959423,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.022296985611319542,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.026474202051758766,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.19629934430122375,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.7052803635597229,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.906337559223175,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.8259614109992981,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.14107048511505127,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.20333382487297058,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.603671669960022,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.10605230927467346,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.08816671371459961,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.1543596237897873,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "wing"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-262": {
+    "sentence": "\" plain living and high thinkino \" was the motto of the philosopher - poet, and that table was never crowded with viands.",
+    "predicates": [
+      {
+        "text": "crowded",
+        "position": 19,
+        "arguments": [
+          {
+            "position": 16,
+            "text": "table",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.13576290011405945,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.01565559394657612,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.041330669075250626,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.037012677639722824,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.14697469770908356,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.5856907367706299,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9030885696411133,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.7350829839706421,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.06214044243097305,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.2700996994972229,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.4621429443359375,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.09075701236724854,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.09471247345209122,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.16374467313289642,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "table"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-264": {
+    "sentence": "\" but he probably was thinking very high when he drew a knife from the buttered toast and cut the leaves of a new book just lent to him!",
+    "predicates": [
+      {
+        "text": "drew",
+        "position": 10,
+        "arguments": [
+          {
+            "position": 12,
+            "text": "knife",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.16412843763828278,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.019631074741482735,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.054875243455171585,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.05185684561729431,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.320497065782547,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.8035385608673096,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9290051460266113,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9035953879356384,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.11153881996870041,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.3224010467529297,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.7913383841514587,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.16478238999843597,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.07481947541236877,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.17369921505451202,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "knife"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-277": {
+    "sentence": "still i beat, beat, beat, perspiringly, but resolutely, while it whisks about, spattering over face, bib, and turban.",
+    "predicates": [
+      {
+        "text": "spat ##tering",
+        "position": 18,
+        "arguments": [
+          {
+            "position": 20,
+            "text": "face",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.13613615930080414,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.021643884479999542,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.034405142068862915,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.03855890780687332,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.18216590583324432,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.7063102722167969,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9131094813346863,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.7593874335289001,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.0920596569776535,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.21054930984973907,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.5756658911705017,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.07818145304918289,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.07488177716732025,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.162267804145813,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "face"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-282": {
+    "sentence": "this would be a pretty way to serve butter always, did it not remind one of cheap hotels kept on the european plan, where those small, slushy, yellow cakes come in with the rolls.",
+    "predicates": [
+      {
+        "text": "serve",
+        "position": 7,
+        "arguments": [
+          {
+            "position": 8,
+            "text": "butter",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.14653563499450684,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.017491191625595093,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.05859243869781494,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.06174210086464882,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.29110512137413025,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.8499150276184082,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9393295049667358,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.8544254302978516,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.13382850587368011,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.36237484216690063,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6971181631088257,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.23803147673606873,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.13971078395843506,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.18991707265377045,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "butter"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-284": {
+    "sentence": "this dainty way, however, would hardly make a bad article good, and no one would crave a berry of ancient firkin butter.",
+    "predicates": [
+      {
+        "text": "would",
+        "position": 17,
+        "arguments": [
+          {
+            "position": 20,
+            "text": "berry",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.08220642805099487,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.00995258241891861,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.023417044430971146,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.02639640122652054,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.10013708472251892,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.3496977388858795,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.7944076657295227,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.568426251411438,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.09677208960056305,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.1962851732969284,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.506632924079895,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.04915601387619972,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.08584699779748917,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.14955969154834747,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "berry"
+          }
+        ]
+      },
+      {
+        "text": "cr ##ave",
+        "position": 18,
+        "arguments": [
+          {
+            "position": 20,
+            "text": "berry",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.11244874447584152,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.015198995359241962,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.03706931322813034,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.052914947271347046,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.23722217977046967,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.7576647996902466,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9141680598258972,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.8015328645706177,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.16059888899326324,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.270465612411499,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6105616688728333,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.14406363666057587,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.07738450169563293,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.21231983602046967,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "berry"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1865_528750.txt-290": {
+    "sentence": "apicius shook his head.",
+    "predicates": [
+      {
+        "text": "shook",
+        "position": 1,
+        "arguments": [
+          {
+            "position": 3,
+            "text": "head",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.4611837565898895,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.2168232500553131,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.5969684720039368,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.5172434449195862,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.1418549120426178,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9286962747573853,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9622393250465393,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.8852804899215698,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.05557096749544144,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.18798761069774628,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.7402343153953552,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.3053576946258545,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.06212453916668892,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.1327969878911972,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "head"
+          }
+        ]
+      }
+    ]
+  },
+  "mag_1977_291350.txt-2": {
+    "sentence": "calculation is their bag, and they have calculated the life right out of a conceit that clearly was not much to begin with.",
+    "predicates": [
+      {
+        "text": "is",
+        "position": 1,
+        "arguments": [
+          {
+            "position": 3,
+            "text": "bag",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.14450013637542725,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.011964727193117142,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.014150084927678108,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.019489452242851257,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.08310215175151825,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.5069370269775391,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.8652780055999756,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.6281818151473999,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.08424250781536102,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.12048855423927307,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6591638922691345,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.06208035722374916,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.10938755422830582,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.05057881772518158,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "bag"
+          }
+        ]
+      }
+    ]
+  },
+  "news_1953_715250.txt-3": {
+    "sentence": "president eisen'hower is expected to appoint to this vacancy the man he proposes to make chairman.",
+    "predicates": [
+      {
+        "text": "appoint",
+        "position": 7,
+        "arguments": [
+          {
+            "position": 12,
+            "text": "man",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.4846648871898651,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.476306289434433,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.8670539855957031,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.884657084941864,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.5000337958335876,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9681665897369385,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9738439321517944,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9785407185554504,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.03874023258686066,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.32650530338287354,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6413654088973999,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.5282638072967529,
+                "binary_prediction": true
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.1476304829120636,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.3115554451942444,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "man"
+          }
+        ]
+      },
+      {
+        "text": "proposes",
+        "position": 14,
+        "arguments": [
+          {
+            "position": 12,
+            "text": "man",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.6989269852638245,
+                "binary_prediction": true
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.7615981698036194,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.9213503003120422,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.9190281629562378,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.1886269450187683,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9692584276199341,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9815791845321655,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9804080724716187,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.015179237350821495,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.1776071935892105,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.5651760697364807,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.5191853642463684,
+                "binary_prediction": true
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.12067344784736633,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.1562052071094513,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "man"
+          }
+        ]
+      }
+    ]
+  },
+  "news_1953_715250.txt-32": {
+    "sentence": "from now on, man moves into a new era of destructive power, capable of creating explosions of a new order of magnitude, dwarfing the mushroom clouds of hiroshimap. and nagasaki.",
+    "predicates": [
+      {
+        "text": "moves",
+        "position": 5,
+        "arguments": [
+          {
+            "position": 4,
+            "text": "man",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.703068733215332,
+                "binary_prediction": true
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.7231810688972473,
+                "binary_prediction": true
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.8956489562988281,
+                "binary_prediction": true
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.8937472701072693,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.352910578250885,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9678149819374084,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9853020906448364,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9674637317657471,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.029031911864876747,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.31170281767845154,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.656887412071228,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.5159643888473511,
+                "binary_prediction": true
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.14919377863407135,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.22754760086536407,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "man"
+          }
+        ]
+      }
+    ]
+  },
+  "news_1916_682750.txt-3": {
+    "sentence": "the line of march will be north on michigan avenue to jackson boulevard, west to state street, north to washington street.",
+    "predicates": [
+      {
+        "text": "will",
+        "position": 4,
+        "arguments": [
+          {
+            "position": 1,
+            "text": "line",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.35045742988586426,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.03520061448216438,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.04675433039665222,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.06626975536346436,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.05598165839910507,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.5146185755729675,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.8877972364425659,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.7506464123725891,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.033177558332681656,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.19815076887607574,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6144940257072449,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.0660826563835144,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.10614308714866638,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.1294914186000824,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "line"
+          }
+        ]
+      }
+    ]
+  },
+  "news_1916_682750.txt-11": {
+    "sentence": "esit sixteenth street,.",
+    "predicates": [
+      {
+        "text": "es ##it",
+        "position": 0,
+        "arguments": [
+          {
+            "position": 2,
+            "text": "street",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.24328717589378357,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.04103837162256241,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.06212496757507324,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.08016669750213623,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.10412508994340897,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.7423272132873535,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9005919694900513,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.7593040466308594,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.06217677518725395,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.168094664812088,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.671157717704773,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.06057193502783775,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.14859479665756226,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.09027720242738724,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "street"
+          }
+        ]
+      }
+    ]
+  },
+  "fic_1979_10650.txt-2": {
+    "sentence": "most players were content to outmaneuver their opponentsin reaching the ball, wrestling it from them, driving it in the direction of the goal posts.",
+    "predicates": [
+      {
+        "text": "out ##man ##eu ##ver",
+        "position": 5,
+        "arguments": [
+          {
+            "position": 10,
+            "text": "ball",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.09491139650344849,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.01850881241261959,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.06830252707004547,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.0742490291595459,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.22938628494739532,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.8785014152526855,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9585879445075989,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9199564456939697,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.06202538684010506,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.4022568464279175,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6301073431968689,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.13883815705776215,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.12110758572816849,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.1944417655467987,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "ball"
+          }
+        ]
+      },
+      {
+        "text": "reaching",
+        "position": 8,
+        "arguments": [
+          {
+            "position": 10,
+            "text": "ball",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.12062286585569382,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.023171180859208107,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.06376123428344727,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.07808244973421097,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.34750300645828247,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.8508068919181824,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9530167579650879,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9234544038772583,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.10512246936559677,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.439010351896286,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.7224408388137817,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.17670868337154388,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.14069825410842896,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.22024261951446533,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "ball"
+          }
+        ]
+      }
+    ]
+  },
+  "fic_1979_10650.txt-63": {
+    "sentence": "eager again for the woods, lost to everything but his senses, fabian would turn the horse on its haunches and trot back into the thicket, cutting through huge stalks of hornbeam, sumac and boxwood.",
+    "predicates": [
+      {
+        "text": "turn",
+        "position": 15,
+        "arguments": [
+          {
+            "position": 17,
+            "text": "horse",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.19516974687576294,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.07445244491100311,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.2809121310710907,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.35574090480804443,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.4826110303401947,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.91326904296875,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9745438098907471,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9515014290809631,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.05896180495619774,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.36470818519592285,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.7244465351104736,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.3373008072376251,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.14622186124324799,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.2325904220342636,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "horse"
+          }
+        ]
+      },
+      {
+        "text": "tr ##ot",
+        "position": 22,
+        "arguments": [
+          {
+            "position": 17,
+            "text": "horse",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.22017832100391388,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.1544235795736313,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.4106060266494751,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.4329967200756073,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.3817684054374695,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.9040780067443848,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9727617502212524,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.9221565127372742,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.03859845548868179,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.29722949862480164,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.6805601716041565,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.2158931940793991,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.11679726094007492,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.139046311378479,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "horse"
+          }
+        ]
+      }
+    ]
+  },
+  "fic_1979_10650.txt-65": {
+    "sentence": "from the refrigerator in his galley he would take a thick slab of beef, glisteningand marbled, its bone doubling its weight, a ribbon of fat hemming the piece like lace.",
+    "predicates": [
+      {
+        "text": "doubling",
+        "position": 20,
+        "arguments": [
+          {
+            "position": 19,
+            "text": "bone",
+            "properties": [
+              {
+                "property": "instigation",
+                "raw_prediction": 0.2324329912662506,
+                "binary_prediction": false
+              },
+              {
+                "property": "volition",
+                "raw_prediction": 0.026067983359098434,
+                "binary_prediction": false
+              },
+              {
+                "property": "awareness",
+                "raw_prediction": 0.04390285536646843,
+                "binary_prediction": false
+              },
+              {
+                "property": "sentient",
+                "raw_prediction": 0.03884625434875488,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_location",
+                "raw_prediction": 0.16989247500896454,
+                "binary_prediction": false
+              },
+              {
+                "property": "existed_before",
+                "raw_prediction": 0.6679202318191528,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_during",
+                "raw_prediction": 0.9209467172622681,
+                "binary_prediction": true
+              },
+              {
+                "property": "existed_after",
+                "raw_prediction": 0.7953618168830872,
+                "binary_prediction": true
+              },
+              {
+                "property": "change_of_possession",
+                "raw_prediction": 0.07797243446111679,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state",
+                "raw_prediction": 0.26522886753082275,
+                "binary_prediction": false
+              },
+              {
+                "property": "was_used",
+                "raw_prediction": 0.5967342257499695,
+                "binary_prediction": true
+              },
+              {
+                "property": "was_for_benefit",
+                "raw_prediction": 0.10659681260585785,
+                "binary_prediction": false
+              },
+              {
+                "property": "partitive",
+                "raw_prediction": 0.10322731733322144,
+                "binary_prediction": false
+              },
+              {
+                "property": "change_of_state_continuous",
+                "raw_prediction": 0.311917781829834,
+                "binary_prediction": false
+              }
+            ],
+            "cased_text": "bone"
+          }
+        ]
+      }
+    ]
+  }
+}
